@@ -1,6 +1,10 @@
+# HyperOS Charge Ring — lock-screen charging capsule
+
+**[English](#english) · [Русская версия](#русская-версия)**
+
 <p align="center"><img src="cover.svg" width="680" alt="HyperOS Charge Ring cover"></p>
 
-# HyperOS Charge Ring — lock-screen charging capsule
+## English
 
 A compact capsule for normal and fast charging. It leaves the clock visible and does not force the screen to wake.
 
@@ -26,8 +30,9 @@ A compact capsule for normal and fast charging. It leaves the clock visible and 
 
 **Rollback:** Disable this module in LSPosed and reboot.
 
-<details>
-<summary><strong>Русская версия</strong></summary>
+---
+
+## Русская версия
 
 Компактная капсула обычной и быстрой зарядки. Она не перекрывает часы и не будит экран.
 
@@ -40,8 +45,6 @@ A compact capsule for normal and fast charging. It leaves the clock visible and 
 **Совместимость.** Redmi Note 14 Pro 4G, HyperOS Global 4.0.2.0. Другие сборки не подтверждены.
 
 **Откат.** Отключи этот модуль в LSPosed и перезагрузи телефон.
-
-</details>
 
 [Changelog](CHANGELOG.md) · [SHA-256 checksums](SHA256SUMS.txt)
 
