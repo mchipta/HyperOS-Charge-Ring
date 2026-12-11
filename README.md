@@ -1,39 +1,40 @@
-![HyperOS-Charge-Ring · 1.0](cover.svg)
+<p align="center"><img src="cover.svg" width="680" alt="HyperOS Charge Ring cover"></p>
 
-# HyperOS-Charge-Ring
+# HyperOS Charge Ring — lock-screen charging capsule
 
-[Русский](#русский) · [English](#english) · **[Релиз / Release 1.0](https://github.com/mchipta/HyperOS-Charge-Ring/releases/tag/v1.0)** · [SHA-256](SHA256SUMS.txt)
+A compact capsule for normal and fast charging. It leaves the clock visible and does not force the screen to wake.
 
-## Русский
+[![GitHub stars](https://img.shields.io/github/stars/mchipta/HyperOS-Charge-Ring?style=flat&color=5c70d6)](https://github.com/mchipta/HyperOS-Charge-Ring/stargazers)
 
-> Компактная стеклянная капсула зарядки на экране блокировки.
+**[Download APK](https://github.com/mchipta/HyperOS-Charge-Ring/releases/latest)** · LSPosed · [All modules](https://github.com/mchipta/HyperOS-Mod-Atlas)
 
-Капсула различает обычную и быструю зарядку. Часы остаются на месте, модуль не будит экран принудительно.
+## Install & activate
 
-**Установка**
+1. Install the **APK** from [Release assets](https://github.com/mchipta/HyperOS-Charge-Ring/releases/latest) as an Android app.
+2. In **LSPosed → Modules**, enable **HyperOS Charge Ring** and select only `com.android.systemui`.
+3. Reboot, wake the lock screen and connect a charger. Test without a second charging-animation mod first.
 
-Установи APK, включи его в LSPosed и выбери только `com.android.systemui`. Перезагрузи телефон после включения. Проверь обычную и быструю зарядку, прежде чем совмещать с другими модами анимации зарядки.
+## Compatibility & rollback
 
-Целевая сборка: Redmi Note 14 Pro 4G, HyperOS Global 4.0.2.0. Другие сборки не подтверждены.
+**Target:** Redmi Note 14 Pro 4G, HyperOS Global 4.0.2.0. Other builds are not confirmed.
 
-Откат: Отключи этот модуль в LSPosed и перезапусти нужный процесс или телефон.
+**Rollback:** Disable this module in LSPosed and reboot.
 
-mchipta. Независимый проект, не связан с Xiaomi или Apple.
+<details>
+<summary><strong>Русская версия</strong></summary>
 
----
+Компактная капсула обычной и быстрой зарядки. Она не перекрывает часы и не будит экран.
 
-## English
+**Установка и активация**
 
-> A compact glass capsule for the lock-screen charging animation.
+1. Установи **APK** из [Assets релиза](https://github.com/mchipta/HyperOS-Charge-Ring/releases/latest) как обычное приложение.
+2. В **LSPosed → Модули** включи **HyperOS Charge Ring** и отметь только `com.android.systemui`.
+3. Перезагрузи телефон, разбуди экран блокировки и подключи зарядку. Сначала проверь без других модов анимации зарядки.
 
-The capsule distinguishes normal and rapid charging. The clock stays visible; the module does not force the screen to wake.
+**Совместимость.** Redmi Note 14 Pro 4G, HyperOS Global 4.0.2.0. Другие сборки не подтверждены.
 
-**Installation**
+**Откат.** Отключи этот модуль в LSPosed и перезагрузи телефон.
 
-Install the APK, enable it in LSPosed, and select only `com.android.systemui`. Reboot after enabling it. Check normal and fast charging before using it alongside other charging-animation mods.
+</details>
 
-Target: Redmi Note 14 Pro 4G, HyperOS Global 4.0.2.0. Other builds are not confirmed.
-
-Rollback: Disable this module in LSPosed and restart the affected process or reboot.
-
-mchipta. Independent project, not affiliated with Xiaomi or Apple.
+[Changelog](CHANGELOG.md) · [SHA-256 checksums](SHA256SUMS.txt)
