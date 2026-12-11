@@ -8,6 +8,12 @@ A compact capsule for normal and fast charging. It leaves the clock visible and 
 
 **[Download APK](https://github.com/mchipta/HyperOS-Charge-Ring/releases/latest)** · LSPosed · [All modules](https://github.com/mchipta/HyperOS-Mod-Atlas)
 
+## Preview
+
+<p align="center"><img src="preview.svg" width="700" alt="CHARGE RING illustrative preview, not a device screenshot"></p>
+
+*Illustration of the feature, not a screenshot from a device.*
+
 ## Install & activate
 
 1. Install the **APK** from [Release assets](https://github.com/mchipta/HyperOS-Charge-Ring/releases/latest) as an Android app.
@@ -38,3 +44,7 @@ A compact capsule for normal and fast charging. It leaves the clock visible and 
 </details>
 
 [Changelog](CHANGELOG.md) · [SHA-256 checksums](SHA256SUMS.txt)
+
+## More modules
+
+[Home Indicator](https://github.com/mchipta/HyperOS-Home-Indicator) · [Torch Hold](https://github.com/mchipta/HyperOS-Torch-Hold) · **[Full module catalog](https://github.com/mchipta/HyperOS-Mod-Atlas)**
