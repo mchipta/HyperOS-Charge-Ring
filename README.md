@@ -12,7 +12,7 @@ A compact capsule for normal and fast charging. It leaves the clock visible and 
 
 [![GitHub stars](https://img.shields.io/github/stars/mchipta/HyperOS-Charge-Ring?style=flat&color=5c70d6)](https://github.com/mchipta/HyperOS-Charge-Ring/stargazers)
 
-**[Download APK](https://github.com/mchipta/HyperOS-Charge-Ring/releases/latest)** · LSPosed · [All modules](https://github.com/mchipta/HyperOS-Mod-Atlas)
+**[Download APK](https://github.com/mchipta/HyperOS-Mod-Atlas/releases/tag/ru-2026.12.13)** · LSPosed · [All modules](https://github.com/mchipta/HyperOS-Mod-Atlas)
 
 ## Preview
 
@@ -22,7 +22,7 @@ A compact capsule for normal and fast charging. It leaves the clock visible and 
 
 ## Install & activate
 
-1. Install the **APK** from [Release assets](https://github.com/mchipta/HyperOS-Charge-Ring/releases/latest) as an Android app.
+1. Install the **APK** from [Release assets](https://github.com/mchipta/HyperOS-Mod-Atlas/releases/tag/ru-2026.12.13) as an Android app.
 2. In **LSPosed → Modules**, enable **HyperOS Charge Ring** and select only `com.android.systemui`.
 3. Reboot, wake the lock screen and connect a charger. Test without a second charging-animation mod first.
 
@@ -38,7 +38,7 @@ A compact capsule for normal and fast charging. It leaves the clock visible and 
 
 **Установка и активация**
 
-1. Установи **APK** из [Assets релиза](https://github.com/mchipta/HyperOS-Charge-Ring/releases/latest) как обычное приложение.
+1. Установи **APK** из [Assets релиза](https://github.com/mchipta/HyperOS-Mod-Atlas/releases/tag/ru-2026.12.13) как обычное приложение.
 2. В **LSPosed → Модули** включи **HyperOS Charge Ring** и отметь только `com.android.systemui`.
 3. Перезагрузи телефон, разбуди экран блокировки и подключи зарядку. Сначала проверь без других модов анимации зарядки.
 
